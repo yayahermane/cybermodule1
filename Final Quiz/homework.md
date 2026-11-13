@@ -6,3 +6,9 @@
 <img width="1470" height="956" alt="Capture d’écran 2026-11-13 à 14 42 26" src="https://github.com/user-attachments/assets/0b37bbe4-bb0d-467e-bbd1-be8ee69abd95" />
 <img width="1470" height="956" alt="Capture d’écran 2026-11-13 à 14 42 44" src="https://github.com/user-attachments/assets/429195c1-641c-44e3-a130-3294df9d7556" />
 <img width="1470" height="956" alt="Capture d’écran 2026-11-13 à 14 42 58" src="https://github.com/user-attachments/assets/a8d3beef-c942-4571-bdbd-7208729dd321" />
+<img width="1470" height="956" alt="Capture d’écran 2026-11-13 à 15 12 36" src="https://github.com/user-attachments/assets/5b53c3f2-a529-4bdd-aa0e-dc7110ae3e06" />
+<img width="1470" height="956" alt="Capture d’écran 2026-11-13 à 15 12 58" src="https://github.com/user-attachments/assets/3b98555e-6890-4c37-9d90-5df033e2deb9" />
+<img width="1470" height="956" alt="Capture d’écran 2026-11-13 à 15 13 28" src="https://github.com/user-attachments/assets/fa80394a-db35-4ee0-8646-63ef508ca7ce" />
+<img width="1470" height="956" alt="Capture d’écran 2026-11-13 à 15 14 00" src="https://github.com/user-attachments/assets/b77918f5-0a3d-4def-8269-f25bb71bd5b7" />
+<img width="1470" height="956" alt="Capture d’écran 2026-11-13 à 15 14 18" src="https://github.com/user-attachments/assets/0ea64e1e-75f2-4924-aedc-075126c25613" />
+<img width="1470" height="956" alt="Capture d’écran 2026-11-13 à 15 14 37" src="https://github.com/user-attachments/assets/80f1e3f5-1252-4335-b339-468b5ad1ed34" />
